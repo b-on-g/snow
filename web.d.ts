@@ -2321,7 +2321,7 @@ declare namespace $ {
             readonly ctime: Date;
         };
         clone(to: string): this | null;
-        watcher(): {
+        watcher(): null | {
             destructor(): void;
         };
         exists(next?: boolean): boolean;
