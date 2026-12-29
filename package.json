@@ -1,6 +1,6 @@
 {
   "name": "bog_snow_demo",
-  "version": "0.0.20261228172803",
+  "version": "0.0.20261229153528",
   "exports": {
     "node": {
       "import": "./node.mjs",
